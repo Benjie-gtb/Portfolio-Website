@@ -4,14 +4,17 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>My-Portfolio</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./css/style.css">
         <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     </head>
 <body>
 
     <header class="header">
     <a href="#home" class="logo">
-        <img src="nemsu-logo.jpg" alt="NEMSU Logo">
+        <span class="logo-mark">BA</span>
     </a>
 
     <nav class="navbar">
@@ -21,7 +24,12 @@
         <a href="#contacts">Contacts</a>
     </nav>
 
-    <button class="gradient-btn">Contact Me</button>
+    <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <i class='bx bx-moon'></i>
+        </button>
+        <a href="#contacts" class="gradient-btn">Contact Me</a>
+    </div>
 
     <i class="bx bx-menu" id="menu-icon"></i>
 
@@ -33,29 +41,21 @@
     <h3>Welcome to my Portfolio</h3>
 
     <div class="social-icons"> 
-        <a href="#"><i class="bx bxl-github"></i></a>
-        <a href="#"><i class="bx bxl-linkedin-square"></i></a>
+        <a href="https://github.com/Benjie-gtb" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i></a>
+        <a href="https://www.linkedin.com/in/BenjieAgravante" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin-square"></i></a>
         <a href="mailto:agravantebenjie656@gmail.com"><i class="bx bx-envelope"></i></a>
-        <a href="tel:09516130398"><i class="bx bx-phone"></i></a>
+        <a href="tel:+639516130398"><i class="bx bx-phone"></i></a>
     </div>
         <div class="btn-group">
-            <a href="#" class="btn">Hire Me</a>
-            <a href="#contact" class="btn">Contacts</a>
+            <a href="#contacts" class="btn">Hire Me</a>
+            <a href="#contacts" class="btn">Contacts</a>
         </div>
 
-    </div>
-
-    <div class="home-img">
-        <img src="my-photo.jpg" alt="">
     </div>
 
 </section>
 
  <section class="about" id="about">
-
-        <div class="about-img">
-            <img src="my-photo.jpg" alt="">
-        </div>
 
         <div class="about-content">
             <h2>About <span>Me</span></h2>
@@ -80,38 +80,41 @@
     <div class="projects-box">
 
     <div class="project-card">
-        <img src="project1.png" alt="">
-
         <h3>PROJECT 1 - WALLPAPER LAYOUT EDITING</h3>
 
-        <p>This laboratory activity was completed as part of our final requirement in 
+        <p class="project-excerpt">This laboratory activity was completed as part of our final requirement in 
+        computer laboratory activity focused on graphic design and digital image editing 
+        using Adobe Photoshop. The task involved creating...
+        <button class="project-more" type="button">more</button></p>
+        <p class="project-full">This laboratory activity was completed as part of our final requirement in 
         computer laboratory activity focused on graphic design and digital image editing 
         using Adobe Photoshop. The task involved creating and editing a visually appealing 
         wallpaper layout, applying design principles such as composition, color harmony, 
         typography, and visual hierarchy. This activity taught by Mr. Gene Boy Pitos II that
         demonstrates my ability to combine creativity with technical precision to produce 
         high-quality digital designs suitable for educational purposes.</p>
-        <div class="btn">Review Project</div>
     </div>
 
      <div class="project-card">
-        <img src="project2.png" alt="">
-
         <h3>PROJECT 2 - TUTORIAL FILMOGRAPHY</h3>
 
-        <p>A tutorial video i created using Filmora that demonstrates a step-by-step 
+        <p class="project-excerpt">A tutorial video i created using Filmora that demonstrates a step-by-step 
+        instructional process how to make a "Paper Plane", with clear sequence, pacing, and transitions...
+        <button class="project-more" type="button">more</button></p>
+        <p class="project-full">A tutorial video i created using Filmora that demonstrates a step-by-step 
         instructional process how to make a "Paper Plane". This laboratory activity includes
         clip editing, transitions, text overlays, and audio integration to produce a clear 
         and engaging educational video.</p>
-        <div class="btn">Review Project</div>
     </div>
 
      <div class="project-card">
-        <img src="project3.png" alt="">
-
         <h3>PROJECT 3 - MYSQL DATABASE AND JAVA SWING APP</h3>
 
-        <p>This lab activity serves as a final requirement in our OOP-Java Programming 
+        <p class="project-excerpt">This lab activity serves as a final requirement in our OOP-Java Programming 
+        course subject led by Mrs. Christine Pitos our instructor that focuses on developing
+        a database-driven application using MySQL, Java GUI and XAMPP...
+        <button class="project-more" type="button">more</button></p>
+        <p class="project-full">This lab activity serves as a final requirement in our OOP-Java Programming 
         course subject led by Mrs. Christine Pitos our instructor that focuses on developing
         a database-driven application using MySQL, Java GUI and XAMPP. The system also was
         designed to store, manage, and retrieve data efficiently through a graphical user 
@@ -121,31 +124,32 @@
         management, SQL queries, and building graphical user interfaces in Java. It also 
         helped me understand how front-end user interfaces interact with back-end databases
         to create functional and user-friendly software applications.</p>
-        <div class="btn">Review Project</div>
     </div>
 
     <div class="project-card">
-        <img src="project4.png" alt="">
-
         <h3>PROJECT 4 - CASH-IN CASH-OUT PROGRAM(PYTHON)</h3>
 
-        <p>This laboratory activity involved developing a simple Cash-In Cash-Out program 
+        <p class="project-excerpt">This laboratory activity involved developing a simple Cash-In Cash-Out program 
+        using the Python programming language in the subject course CS112-C Intermediate 
+        Programming, focusing on practical transaction logic and balance updates...
+        <button class="project-more" type="button">more</button></p>
+        <p class="project-full">This laboratory activity involved developing a simple Cash-In Cash-Out program 
         using the Python programming language in the subject course CS112-C Intermediate 
         Programming. The objective of the activity was to apply fundamental programming 
         concepts such as variables, conditional statements (if-else, else-if & elif), loops, 
         and user input. The program allows users to perform basic financial transactions by
         adding cash money (cash in) or withdrawing cash (cash out), while automatically 
         updating and displaying the current balance.</p>
-        
-        <div class="btn">Review Project</div>
     </div>
 
     <div class="project-card">
-        <img src="project5.png" alt="">
-
         <h3>PROJECT 5 - PROCESS SYSTEM</h3>
 
-        <p>This system was developed as a laboratory activity and serves as a final requirement
+        <p class="project-excerpt">This system was developed as a laboratory activity and serves as a final requirement
+        for the Fundamentals of Programming course using the C Language. The system was designed
+        to calculate the area and perimeter of geometric polygons in Mathematics...
+        <button class="project-more" type="button">more</button></p>
+        <p class="project-full">This system was developed as a laboratory activity and serves as a final requirement
         for the Fundamentals of Programming course using the C Language. The system was designed
         to calculate the area and perimeter of geometric polygons in Mathematics based on user 
         input. The program processes numerical data and applies mathematical formulas to determine 
@@ -155,8 +159,7 @@
         applied to real-world applications, particularly in Geographic Information Systems 
         (GIS), where calculating the area and perimeter of land boundaries and spatial 
         polygons is essential for geographic analysis and mapping.</p>
-        
-        <div class="btn">Review Project</div>
+    </div>
     </div>
 
 </section>
@@ -170,7 +173,7 @@
     <div class="contact-container">
         <div class="contact-box">
             <i class='bx bxl-github'></i>
-            <a href="https://github.com/BenjieAgravante" target="_blank">github.com/BenjieAgravante</a>
+            <a href="https://github.com/Benjie-gtb" target="_blank">@BenjieAgravante</a>
         </div>
 
         <div class="contact-box">
@@ -185,10 +188,21 @@
 
         <div class="contact-box">
             <i class='bx bxl-linkedin'></i>
-            <a href="https://www.linkedin.com/in/BenjieAgravante" target="_blank">linkedin.com/in/BenjieAgravante</a>
+            <a href="https://www.linkedin.com/in/BenjieAgravante" target="_blank">@BenjieAgravante</a>
         </div>
+    </div>
 
 </section>
+
+<div class="project-modal" id="project-modal" aria-hidden="true">
+    <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close project details">
+            <i class='bx bx-x'></i>
+        </button>
+        <h3 id="project-modal-title"></h3>
+        <p id="project-modal-text"></p>
+    </div>
+</div>
 
 <footer class="footer">
     <ul class="footer-links">
@@ -203,7 +217,7 @@
     </p>
 </footer>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
 
 </body>
 </html>
